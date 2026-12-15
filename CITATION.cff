@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the software release and the original PyScrew data when using this work."
+title: "Screwdriving inspection capacity: torque-angle analysis of head seating in self-tapping joints"
+type: software
+authors:
+  - family-names: Hamam
+    given-names: Habib
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/hamamh66/screwdriving-inspection-capacity"
+abstract: "Workpiece-grouped screening of 4307 accepted industrial screwdriving runs. Includes Python code, derived feature data, run-level predictions, inspection decisions, and a 50-budget bootstrap analysis. Software is MIT licensed. Data are attributed to West and Deuse and distributed under CC BY 4.0."
